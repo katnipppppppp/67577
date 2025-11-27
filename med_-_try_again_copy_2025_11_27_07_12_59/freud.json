@@ -1,0 +1,92 @@
+{
+  "id": [
+    {
+      "category": "fears",
+      "statement": [
+        "THE %nn% IS WATCHING ME.",
+        "I NEED TO ESCAPE FROM %nn%.",
+        "WHEN I %vb%, THE DARKNESS GROWS.",
+        "DESTROY THE %nn% BEFORE IT DESTROYS ME."
+      ]
+    },
+    {
+      "category": "desires",
+      "statement": [
+        "I MUST POSSESS %nn% IMMEDIATELY.",
+        "WHY CAN'T I %vb% WHENEVER I WANT?",
+        "MY HUNGER FOR %nn% IS ENDLESS.",
+        "GIVE ME THE %nn% NOW."
+      ]
+    },
+    {
+      "category": "violence",
+      "statement": [
+        "SMASH THE %nn% INTO DUST.",
+        "LET ME %vb% THEM ALL!",
+        "THE %nn% DESERVES TO SUFFER.",
+        "VIOLENCE IS THE ONLY LANGUAGE %nn% UNDERSTANDS."
+      ]
+    },
+    {
+      "category": "food & drink",
+      "statement": [
+        "CONSUME THE %nn% WHOLE.",
+        "I WANT TO %vb% AND FEAST FOREVER.",
+        "THE %nn% LOOKS DELICIOUS. I WILL TAKE IT."
+      ]
+    },
+    {
+      "category": "politics",
+      "statement": [
+        "BURN THE %nn% DOWN.",
+        "WE MUST %vb% THE SYSTEM.",
+        "THE %nn% IS A LIE TOLD BY TYRANTS."
+      ]
+    }
+  ],
+  "superego": [
+    {
+      "category": "fears",
+      "statement": [
+        "YOUR FEAR OF %nn% IS CHILDISH.",
+        "CONTROL YOUR URGE TO %vb%.",
+        "SOCIETY DOES NOT TOLERATE COWARDICE TOWARD %nn%.",
+        "SUPPRESS THIS ANXIETY IMMEDIATELY."
+      ]
+    },
+    {
+      "category": "desires",
+      "statement": [
+        "YOU CANNOT SIMPLY %vb% AS YOU PLEASE.",
+        "OBSESSION WITH %nn% IS UNHEALTHY.",
+        "CIVILIZED PEOPLE REPRESS THE NEED FOR %nn%.",
+        "REDIRECT THIS DRIVE INTO WORK."
+      ]
+    },
+    {
+      "category": "violence",
+      "statement": [
+        "THOUGHTS OF %nn% MUST BE REPORTED.",
+        "TO %vb% IS TO BREAK THE LAW.",
+        "AGGRESSION TOWARD %nn% WILL BE PUNISHED.",
+        "THE STATE HANDLES JUSTICE, NOT YOU."
+      ]
+    },
+    {
+      "category": "food & drink",
+      "statement": [
+        "EXCESSIVE USE OF %nn% IS WASTEFUL.",
+        "YOU MUST %vb% IN MODERATION.",
+        "GLUTTONY FOR %nn% IS A FAILURE OF WILL."
+      ]
+    },
+    {
+      "category": "politics",
+      "statement": [
+        "RESPECT THE %nn% AND THE HIERARCHY.",
+        "TO %vb% AGAINST ORDER IS TREASON.",
+        "YOUR THOUGHTS ON %nn% HAVE BEEN NOTED."
+      ]
+    }
+  ]
+}

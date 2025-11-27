@@ -1,0 +1,45 @@
+{
+  "id": [
+    {
+      "name": "food",
+      "statement": [
+        "REF: HYPER-GLUTTONY-A",
+        "REF: ORAL-FIXATION-B",
+        "REF: METABOLIC-EXCESS-C"
+      ]
+    },
+    {
+      "name": "desires",
+      "statement": [
+        "REF: CHRONIC-LUST-01",
+        "REF: PATHOLOGICAL-GREED-02",
+        "REF: MANIC-ENVY-03",
+        "REF: IMPULSE-CONTROL-ERR"
+      ]
+    },
+    {
+      "name": "fears",
+      "statement": [
+        "REF: ACUTE-HYSTERIA-X",
+        "REF: PARANOID-DELUSION-Y",
+        "REF: EGO-COLLAPSE-Z"
+      ]
+    },
+    {
+      "name": "violence",
+      "statement": [
+        "REF: PRIMAL-RAGE-V1",
+        "REF: ANTI-SOCIAL-V2",
+        "REF: DESTRUCTIVE-URGE-V3"
+      ]
+    },
+    {
+      "name": "politics",
+      "statement": [
+        "REF: SUBVERSIVE-THOUGHT-P1",
+        "REF: ANARCHIC-TENDENCY-P2",
+        "REF: HIERARCHY-REJECTION-P3"
+      ]
+    }
+  ]
+}
